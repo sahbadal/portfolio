@@ -44,15 +44,17 @@ const Projects = () => {
 
                                 {/* Links */}
                                 <div className="flex justify-between mt-auto pt-4 border-t">
-                                    <a
-                                        href={project.github}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="flex items-center gap-1 text-sm text-gray-700 hover:text-black transition"
-                                    >
-                                        <Github size={18} />
-                                        Code
-                                    </a>
+                                    {project.github && (
+                                        <a
+                                            href={project.github}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="flex items-center gap-1 text-sm text-gray-700 hover:text-black transition"
+                                        >
+                                            <Github size={18} />
+                                            Code
+                                        </a>
+                                    )}
                                     {project.demo && (
                                         <a
                                             href={project.demo}

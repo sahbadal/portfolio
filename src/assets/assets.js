@@ -1,17 +1,15 @@
-import bg_removal from "./bg-removal.png";
-import mern_auth from "./mern-authentication.png";
-import ai_image from "./ai-image.png";
-import note_taking from "./note-taking.png";
-import food_delivery from "./food-delivery.png";
-import aiverse from "./aiverse.png";
-import tiffin_delight from "./tiffindelight.png";
+import multiplayer_backend from "./multiplayer-backend.png";
+import onenet from "./onenet.png";
+import packmyrepo from "./packmyrepo.png";
+import leaderboard from "./leaderboard.png";
+import audio_generator from "./audio-generator.png";
+import quantum_arcadia from "./quantum-arcadia.png";
 
 export const assets = {
-  bg_removal,
-  mern_auth,
-  ai_image,
-  note_taking,
-  food_delivery,
-  aiverse,
-  tiffin_delight,
+  multiplayer_backend,
+  onenet,
+  packmyrepo,
+  leaderboard,
+  audio_generator,
+  quantum_arcadia,
 };

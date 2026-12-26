@@ -1,54 +1,52 @@
-import { FaCloud } from "react-icons/fa";
+import { FaServer } from "react-icons/fa";
 import {
-  SiCss3,
   SiDocker,
-  SiExpress,
   SiGit,
   SiGithub,
+  SiGithubactions,
   SiGo,
-  SiHtml5,
   SiJavascript,
-  SiMongodb,
-  SiNodedotjs,
+  SiLinux,
+  SiNextdotjs,
+  SiNginx,
   SiPostgresql,
   SiPostman,
   SiReact,
   SiRedis,
   SiTailwindcss,
   SiTypescript,
-  SiLinux,
-  SiNginx,
+  SiUnity,
 } from "react-icons/si";
+import { TbBrandCSharp } from "react-icons/tb";
 
 export const skills = {
   languages: [
     { name: "Golang", icon: <SiGo color="#00ADD8" size={24} /> },
+    { name: "C#", icon: <TbBrandCSharp color="#68217A" size={24} /> },
     { name: "TypeScript", icon: <SiTypescript color="#3178c6" size={24} /> },
     { name: "JavaScript", icon: <SiJavascript color="#f7df1e" size={24} /> },
-    { name: "SQL", icon: <SiPostgresql color="#336791" size={24} /> },
-    { name: "HTML", icon: <SiHtml5 color="#e34f26" size={24} /> },
-    { name: "CSS", icon: <SiCss3 color="#1572b6" size={24} /> },
   ],
 
   frameworks: [
     { name: "Go Chi", icon: <SiGo color="#00ADD8" size={24} /> },
-    { name: "Node.js", icon: <SiNodedotjs color="#339933" size={24} /> },
-    { name: "Express", icon: <SiExpress color="#000000" size={24} /> },
+    { name: "gRPC", icon: <FaServer color="#244c5a" size={24} /> },
+    { name: "Unity", icon: <SiUnity color="#000000" size={24} /> },
+    { name: "Photon Fusion", icon: <FaServer color="#004480" size={24} /> },
+    { name: "Next.js", icon: <SiNextdotjs color="#000000" size={24} /> },
     { name: "React", icon: <SiReact color="#61dafb" size={24} /> },
     { name: "Tailwind CSS", icon: <SiTailwindcss color="#38bdf8" size={24} /> },
   ],
 
   databases: [
     { name: "PostgreSQL", icon: <SiPostgresql color="#336791" size={24} /> },
-    { name: "MongoDB", icon: <SiMongodb color="#47A248" size={24} /> },
-    { name: "Valkey", icon: <SiRedis color="#DC382D" size={24} /> },
+    { name: "Redis / Valkey", icon: <SiRedis color="#DC382D" size={24} /> },
   ],
 
   tools: [
+    { name: "Docker", icon: <SiDocker color="#0db7ed" size={24} /> },
     { name: "Git", icon: <SiGit color="#f05032" size={24} /> },
     { name: "GitHub", icon: <SiGithub color="#181717" size={24} /> },
-    { name: "Docker", icon: <SiDocker color="#0db7ed" size={24} /> },
-    { name: "AWS", icon: <FaCloud color="#ff9900" size={24} /> },
+    { name: "GitHub Actions", icon: <SiGithubactions color="#2088FF" size={24} /> },
     { name: "Linux", icon: <SiLinux color="#FCC624" size={24} /> },
     { name: "Nginx", icon: <SiNginx color="#009639" size={24} /> },
     { name: "Postman", icon: <SiPostman color="#FF6C37" size={24} /> },

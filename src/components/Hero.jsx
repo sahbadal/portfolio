@@ -12,10 +12,10 @@ const Hero = () => {
                             Hi, I'm <span className="text-blue-600">Badal Sah</span>
                         </h1>
                         <h2 className="text-xl md:text-2xl text-gray-600 mb-6">
-                          Backend-Focused Full Stack Developer | Golang | Node.js | React.js | PostgreSQL | AWS
+                          Backend Developer | Go | PostgreSQL | Redis | Multiplayer &amp; Unity
                         </h2>
                         <p className="text-lg text-gray-700 mb-8 max-w-2xl">
-                          I develop modern web applications with expertise in backend systems, REST APIs, databases, cloud deployment, and responsive frontend experiences.
+                          I work at Quantum Arcadia, a studio making VR games for Meta Quest. I build backend services, multiplayer systems and developer tools, mostly in Go and Unity.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                             <a
@@ -44,7 +44,7 @@ const Hero = () => {
                             <div className="w-80 h-80 md:w-96 md:h-96 rounded-full overflow-hidden shadow-2xl border-8 border-white">
                                 <img
                                     src={badalImage}
-                                    alt="Badal Sah - Full Stack Developer"
+                                    alt="Badal Sah - Backend Developer"
                                     className="w-full h-full object-cover object-center"
                                 />
                             </div>
